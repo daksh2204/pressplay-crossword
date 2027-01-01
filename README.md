@@ -8,7 +8,7 @@ Pressplay turns a day of news into a 9×9 crossword. A sports fan, an entertainm
 
 Open the downloaded HTML file in a browser. All eight editions, recorded attempts and charts work offline without a server or API key.
 
-![Pressplay desktop](docs/desktop.png)
+![Pressplay desktop](docs/pressplay-desktop.png)
 
 ## What did the creator learn?
 
@@ -23,12 +23,12 @@ Both creators ranked the same candidate grids on each date. The readers stayed f
 
 | Replay each guess | Inspect each update |
 |:---:|:---:|
-| [![Agent replay showing the selected reader's attempts](docs/replay.png)](docs/replay.png) | [![Learning report showing predicted solve rates and actual scores](docs/learning.png)](docs/learning.png) |
+| [![Agent replay showing the selected reader's attempts](docs/pressplay-replay.png)](docs/pressplay-replay.png) | [![Learning report showing predicted solve rates and actual scores](docs/pressplay-learning.png)](docs/pressplay-learning.png) |
 
 <details>
 <summary>See the mobile puzzle and touch keyboard</summary>
 <br>
-<img src="docs/mobile.png" width="340" alt="Pressplay mobile crossword with touch keyboard and synchronized clues">
+<img src="docs/pressplay-mobile.png" width="340" alt="Pressplay mobile crossword with touch keyboard and synchronized clues">
 </details>
 
 ## Two-minute tour
