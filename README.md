@@ -4,7 +4,7 @@
 
 Pressplay turns a day of news into a 9×9 crossword. A sports fan, an entertainment fan and a current affairs fan play the same grid. After each round, the creator uses their guesses to choose the next puzzle.
 
-**[Download the playable demo](https://github.com/dakshmalik-afk/pressplay-crossword/raw/refs/heads/main/Pressplay.html)** · [Read the one-page summary](output/Pressplay-notes.pdf) · [Inspect the final puzzles](output/final/) · [View the learning log](output/improvement.json)
+**[Download the playable demo](https://github.com/daksh2204/pressplay-crossword/raw/refs/heads/main/Pressplay.html)** · [Read the one-page summary](output/Pressplay-notes.pdf) · [Inspect the final puzzles](output/final/) · [View the learning log](output/improvement.json)
 
 Open the downloaded HTML file in a browser. All eight editions, recorded attempts and charts work offline without a server or API key.
 
@@ -42,7 +42,7 @@ Both creators ranked the same candidate grids on each date. The readers stayed f
 Python 3.10 or 3.11. From this folder on Windows, use the following commands for a fresh checkout.
 
 ```powershell
-git clone https://github.com/dakshmalik-afk/pressplay-crossword.git
+git clone https://github.com/daksh2204/pressplay-crossword.git
 cd pressplay-crossword
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
