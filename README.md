@@ -1,8 +1,35 @@
 # Pressplay
 
-A daily news crossword with three simulated readers and a creator that learns from their attempts. Open **[Pressplay.html](Pressplay.html)** in a browser after downloading. Everything needed to play and inspect the recorded run is embedded. No account, API key or server is required.
+**One crossword. Three readers. Can all three solve five or six clues out of eight?**
+
+Pressplay turns a day of news into a 9×9 crossword. A sports fan, an entertainment fan and a current affairs fan play the same grid. After each round, the creator uses their guesses to choose the next puzzle.
+
+**[Download the playable demo](https://github.com/dakshmalik-afk/pressplay-crossword/raw/refs/heads/main/Pressplay.html)** · [Read the one-page summary](output/Pressplay-notes.pdf) · [Inspect the final puzzles](output/final/) · [View the learning log](output/improvement.json)
+
+Open the downloaded HTML file in a browser. All eight editions, recorded attempts and charts work offline without a server or API key.
 
 ![Pressplay desktop](docs/desktop.png)
+
+## What did the creator learn?
+
+In round one, the three readers solved **7, 8 and 7** words. The puzzle was too easy. After observing those attempts, the creator would have selected **4 headline clues instead of 7** from the same pool. Article details gave readers an advantage in their favorite topic without making every clue easy for everyone.
+
+| Plays within the 5–6 word target | Initial creator | Trained creator |
+|---|---:|---:|
+| [Three final days](output/comparison.json) | 5 of 9 | **9 of 9** |
+| [Three additional days](output/audit/report.json) | 6 of 9 | **9 of 9** |
+
+Both creators ranked the same candidate grids on each date. The readers stayed fixed. These results measure simulated play. The final dates were reviewed during development, and the additional dates were evaluated separately after the policy was frozen.
+
+| Replay each guess | Inspect each update |
+|:---:|:---:|
+| [![Agent replay showing the selected reader's attempts](docs/replay.png)](docs/replay.png) | [![Learning report showing predicted solve rates and actual scores](docs/learning.png)](docs/learning.png) |
+
+<details>
+<summary>See the mobile puzzle and touch keyboard</summary>
+<br>
+<img src="docs/mobile.png" width="340" alt="Pressplay mobile crossword with touch keyboard and synchronized clues">
+</details>
 
 ## Two-minute tour
 
@@ -10,13 +37,13 @@ A daily news crossword with three simulated readers and a creator that learns fr
 2. In **Agent replay**, choose a reader and step through the actual guesses. Compare the same grid for a different persona. Each reader has a separate memory for that play.
 3. In **Learning**, select round one. Examine the change in the number of headline clues that would have been chosen on the same day. Select a later round to see how the estimates settle. The table compares the initial and frozen policies on matched dates.
 
-[Mobile](docs/mobile.png) · [Replay](docs/replay.png) · [Learning](docs/learning.png) · [One-page notes](output/Pressplay-notes.pdf)
-
 ## Rebuild the run
 
 Python 3.10 or 3.11. From this folder on Windows, use the following commands for a fresh checkout.
 
 ```powershell
+git clone https://github.com/dakshmalik-afk/pressplay-crossword.git
+cd pressplay-crossword
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe run.py
