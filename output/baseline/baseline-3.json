@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####M####",
+    "###POINTS",
+    "####S###C",
+    "##PICK##O",
+    "##L#O###T",
+    "##A#WORST",
+    "##N####T#",
+    "EAST###E#",
+    "#######M#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MOSCOW",
+      "clue": "The current two-day ceasefire began after ___ launched heavy air raids on Ukraine",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+        "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "POINTS",
+      "clue": "Qantas ___ also could no longer be earned at David Jones from 30 November",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SCOTT",
+      "clue": "Andrew ___ heads up the red couch, talking about his new Oscar-tipped biopic Elsinore",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "PICK",
+      "clue": "Falcons cut former first-round ___ James Pearce Jr after reported fight left teammate injured",
+      "topic": "sports",
+      "source": {
+        "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "PLANS",
+      "clue": "Tackling cost of living crisis at heart of ___ for 2027, says Burnham",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "WORST",
+      "clue": "The best, ___ and weirdest of American sports in 2026",
+      "topic": "sports",
+      "source": {
+        "title": "The best, worst and weirdest of American sports in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "STEM",
+      "clue": "Now 22, D’Leesa had always wanted to make music but initially pursued a more stable career in ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "EAST",
+      "clue": "In 2025, an 89-year-old man won his battle to save the last phone box in a village in ___ Anglia",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "PICK"
+        },
+        {
+          "word": "4D",
+          "guess": "PLANS"
+        },
+        {
+          "word": "5A",
+          "guess": "WORST"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 3,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "PICK"
+        },
+        {
+          "word": "4D",
+          "guess": "PLANS"
+        },
+        {
+          "word": "5A",
+          "guess": "WORST"
+        },
+        {
+          "word": "3D",
+          "guess": "SCOTT"
+        },
+        {
+          "word": "6D",
+          "guess": "STEM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MOSCOW"
+        },
+        {
+          "word": "4A",
+          "guess": "PICK"
+        },
+        {
+          "word": "4D",
+          "guess": "PLANS"
+        },
+        {
+          "word": "5A",
+          "guess": "WORST"
+        },
+        {
+          "word": "2A",
+          "guess": "POINTS"
+        },
+        {
+          "word": "7A",
+          "guess": "EAST"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

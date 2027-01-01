@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-14",
+  "grid": [
+    "#########",
+    "####FIFA#",
+    "##R###A#E",
+    "##U###SEA",
+    "##SMITH#S",
+    "##S###I#T",
+    "##I##DON#",
+    "##A###N##",
+    "LONDON###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "FIFA",
+      "clue": "Only two ___ council members took chance to read World Cup sell-off documents",
+      "topic": "sports",
+      "source": {
+        "title": "Only two Fifa council members took chance to read World Cup sell-off documents",
+        "url": "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "FASHION",
+      "clue": "The 50 best albums of 2026: No 5 – Charli xcx: Music, ___, Film",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 5 – Charli xcx: Music, Fashion, Film",
+        "url": "https://www.theguardian.com/music/2026/dec/14/the-50-best-albums-of-2026-no-5-charli-xcx-music-fashion-film",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "RUSSIAN",
+      "clue": "UK prepares new war plan in event of ___ attack",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK prepares new war plan in event of Russian attack",
+        "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "EAST",
+      "clue": "South ___ Water shelves cash plan as investors balk at regulatory uncertainty",
+      "topic": "current_affairs",
+      "source": {
+        "title": "South East Water shelves cash plan as investors balk at regulatory uncertainty",
+        "url": "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "SEA",
+      "clue": "BP announces $3.6bn deal to exit North ___ after more than 60 years",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "SMITH",
+      "clue": "Michael ___ delivers vintage darts display to set up PDC worlds clash with Anderson",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "DON",
+      "clue": "___ Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
+      "topic": "sports",
+      "source": {
+        "title": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
+        "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LONDON",
+      "clue": "At the Royal Opera House, ___, until 17 February",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Magic Flute review – the Royal Opera orchestra play beautifully for Stasevska",
+        "url": "https://www.theguardian.com/culture/2026/dec/14/the-magic-flute-review-royal-opera-house-dalia-stasevska-david-mcvicar",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SEA"
+        },
+        {
+          "word": "1A",
+          "guess": "FIFA"
+        },
+        {
+          "word": "2D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "4D",
+          "guess": "EAST"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "RUSSIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "DON"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SEA"
+        },
+        {
+          "word": "1A",
+          "guess": "FIFA"
+        },
+        {
+          "word": "2D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "4D",
+          "guess": "EAST"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "RUSSIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "LONDON"
+        },
+        {
+          "word": "7A",
+          "guess": "DON"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SEA"
+        },
+        {
+          "word": "1A",
+          "guess": "FIFA"
+        },
+        {
+          "word": "2D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "4D",
+          "guess": "EAST"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "3D",
+          "guess": "RUSSIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "DON"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

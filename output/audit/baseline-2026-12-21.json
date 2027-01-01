@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##V######",
+    "##I##PARK",
+    "##L#N#F##",
+    "##L#I#F##",
+    "##ANGLO##",
+    "####H#R##",
+    "#UNITED##",
+    "#A#######",
+    "ZEALAND##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "VILLA",
+      "clue": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston ___",
+      "topic": "sports",
+      "source": {
+        "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "PARK",
+      "clue": "Anyway, Lord and Sproxton hired ___ in 1985",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "AFFORD",
+      "clue": "Imperial Brands can ___ to tell bidders to cough up a proper price or go away",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "NIGHT",
+      "clue": "The album also included an even bigger hit in December 1963 (Oh What a ___)",
+      "topic": "entertainment",
+      "source": {
+        "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
+        "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ANGLO",
+      "clue": "___ American mine’s toxic spill into Chilean river creates environmental crisis",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "UNITED",
+      "clue": "Manchester ___, take heart: the teams bottom on Christmas Day who beat the drop",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
+        "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 2,
+      "answer": "UAE",
+      "clue": "UN forced to appoint caretaker secretary general as UK row with ___ deepens",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ZEALAND",
+      "clue": "New ___ secure famous last-gasp Test win over injury-ravaged Australia",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "3D",
+          "guess": "AFFORD"
+        },
+        {
+          "word": "6D",
+          "guess": "UAE"
+        },
+        {
+          "word": "7A",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "5A",
+          "guess": "ANGLO"
+        },
+        {
+          "word": "1D",
+          "guess": "VILLA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AFFORD"
+        },
+        {
+          "word": "2A",
+          "guess": "PARK"
+        },
+        {
+          "word": "6A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "6D",
+          "guess": "UAE"
+        },
+        {
+          "word": "7A",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "4D",
+          "guess": "NIGHT"
+        },
+        {
+          "word": "5A",
+          "guess": "ANGLO"
+        },
+        {
+          "word": "1D",
+          "guess": "VILLA"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "AFFORD"
+        },
+        {
+          "word": "6A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "6D",
+          "guess": "UAE"
+        },
+        {
+          "word": "7A",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "5A",
+          "guess": "ANGLO"
+        },
+        {
+          "word": "1D",
+          "guess": "VILLA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

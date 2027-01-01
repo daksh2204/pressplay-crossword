@@ -1,0 +1,8 @@
+.news/
+__pycache__/
+.venv/
+*.log
+.env
+tmp/
+Pressplay-source.zip
+Pressplay-submission.zip

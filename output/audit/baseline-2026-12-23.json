@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "###TRUMP#",
+    "C#####I##",
+    "L#O###N##",
+    "I#LABOUR#",
+    "NFL###T##",
+    "T#ISRAEL#",
+    "##E#Y#S##",
+    "####A####",
+    "####N####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "TRUMP",
+      "clue": "Top UAE official offloads 49% stake in ___ family’s World Liberty Financial",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MINUTES",
+      "clue": "The other day he came on for the final 10 ___ [against Tottenham]",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "CLINT",
+      "clue": "Most people thought ___ Eastwood was a Republican. The truth was complicated",
+      "topic": "entertainment",
+      "source": {
+        "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated",
+        "url": "https://www.theguardian.com/global/2026/dec/23/clint-eastwood-politics",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "OLLIE",
+      "clue": "___ Robinson says England are a stronger team without Stokes in bowling lineup",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Robinson says England are a stronger team without Stokes in bowling lineup",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/ollie-robinson-england-stronger-team-without-ben-stokes-cricket",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "LABOUR",
+      "clue": "Former ___ aide sentenced for £6,000 fraud on train tickets and hotels",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "NFL",
+      "clue": "Baseball wants to be the ___. It should be careful what it wishes for",
+      "topic": "sports",
+      "source": {
+        "title": "Baseball wants to be the NFL. It should be careful what it wishes for",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "ISRAEL",
+      "clue": "Spain boycotts 2027 Eurovision song contest over ___’s participation",
+      "topic": "entertainment",
+      "source": {
+        "title": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8D",
+      "direction": "down",
+      "row": 6,
+      "col": 5,
+      "answer": "RYAN",
+      "clue": "The Dutchman will face ___ Joyce when the tournament resumes after its Christmas break",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "NFL"
+        },
+        {
+          "word": "8D",
+          "guess": "RYAN"
+        },
+        {
+          "word": "3D",
+          "guess": "CLINT"
+        },
+        {
+          "word": "2D",
+          "guess": "MINUTES"
+        },
+        {
+          "word": "7A",
+          "guess": "ISRAEL"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "OLLIE"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "6A",
+          "guess": "NFL"
+        },
+        {
+          "word": "3D",
+          "guess": "CLINT"
+        },
+        {
+          "word": "7A",
+          "guess": "ISRAEL"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "OLLIE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "NFL"
+        },
+        {
+          "word": "3D",
+          "guess": "CLINT"
+        },
+        {
+          "word": "1A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7A",
+          "guess": "ISRAEL"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "OLLIE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

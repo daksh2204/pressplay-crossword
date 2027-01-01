@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f1">
+  <title>Pressplay — The Daily Crossword</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap mast">
+    <a class="logo" href="#play"><img src="assets/mark.svg" alt="" width="30" height="30">Pressplay</a>
+    <nav aria-label="Sections">
+      <a href="#play">Play</a>
+      <a href="#replay">Agent replay</a>
+      <a href="#learning">Learning</a>
+    </nav>
+    <button id="help" data-action="help"><span data-icon="help"></span>How to play</button>
+  </div></header>
+  <main class="wrap"><p role="status" class="loading">Opening the crossword…</p></main>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

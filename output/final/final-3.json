@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "######E##",
+    "AMERICAN#",
+    "####R#S##",
+    "#U#WANTED",
+    "#N##N###A",
+    "#INDIAN#V",
+    "#T##A###I",
+    "LEARN###D",
+    "#D#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "EAST",
+      "clue": "In 2025, an 89-year-old man won his battle to save the last phone box in a village in ___ Anglia",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "AMERICAN",
+      "clue": "The best, worst and weirdest of ___ sports in 2026",
+      "topic": "sports",
+      "source": {
+        "title": "The best, worst and weirdest of American sports in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "IRANIAN",
+      "clue": "Rehearsals for a Revolution review – powerfully personal picture of ___ history",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "UNITED",
+      "clue": "Not all Manchester ___ signings in the post-Alex Ferguson era have been stinkers",
+      "topic": "sports",
+      "source": {
+        "title": "Five great Premier League free transfers, from Gullit to Okocha",
+        "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "WANTED",
+      "clue": "Now 22, D’Leesa had always ___ to make music but initially pursued a more stable career in Stem",
+      "topic": "entertainment",
+      "source": {
+        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DAVID",
+      "clue": "Woolworths announces $1bn in lost sales from cyber-attacks while ___ Jones pauses gift cards",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "INDIAN",
+      "clue": "English cricket warned to expect major finance hit after slump in ___ media rights",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "LEARN",
+      "clue": "South Africa ___ lessons and leave England looking for answers before decider",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa learn lessons and leave England looking for answers before decider",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/south-africa-learn-lessons-and-leave-england-looking-for-answers-before-decider",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DAVID"
+        },
+        {
+          "word": "2A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "4D",
+          "guess": "UNITED"
+        },
+        {
+          "word": "7A",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "LEARN"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "WANTED"
+        },
+        {
+          "word": "6D",
+          "guess": "DAVID"
+        },
+        {
+          "word": "2A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "7A",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "LEARN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DAVID"
+        },
+        {
+          "word": "2A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "7A",
+          "guess": "INDIAN"
+        },
+        {
+          "word": "8A",
+          "guess": "LEARN"
+        },
+        {
+          "word": "3D",
+          "guess": "IRANIAN"
+        },
+        {
+          "word": "1D",
+          "guess": "EAST"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

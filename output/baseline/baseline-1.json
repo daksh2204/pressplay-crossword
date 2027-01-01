@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#######G#",
+    "####SPORT",
+    "#####R#A#",
+    "#G#GREEN#",
+    "#E#R#M#T#",
+    "#M#A#I###",
+    "#I#M#E###",
+    "#N#M#RISK",
+    "CITY#####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "GRANT",
+      "clue": "Low-budget vagina! Richard E ___’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "SPORT",
+      "clue": "The ___ where cheating is never par for the course",
+      "topic": "sports",
+      "source": {
+        "title": "The sport where cheating is never par for the course",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/the-sport-where-cheating-is-never-par-for-the-course",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "PREMIER",
+      "clue": "___ League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "GEMINI",
+      "clue": "Cyber-attackers steal code linked to Google’s ___ AI models",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "GREEN",
+      "clue": "Warriors reportedly agree to trade Draymond ___ to Wizards for Anthony Davis in blockbuster deal",
+      "topic": "sports",
+      "source": {
+        "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "GRAMMY",
+      "clue": "Along the way she picked up 13 ___ awards",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "RISK",
+      "clue": "Burnham avoids ___ of retaliation by pulling punches over Trump’s Cuba strikes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "CITY",
+      "clue": "Manchester ___ drop Donnarumma then two points at improved Everton",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GRANT"
+        },
+        {
+          "word": "5A",
+          "guess": "GREEN"
+        },
+        {
+          "word": "4D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6A",
+          "guess": "RISK"
+        },
+        {
+          "word": "2A",
+          "guess": "SPORT"
+        },
+        {
+          "word": "7A",
+          "guess": "CITY"
+        },
+        {
+          "word": "3D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GRANT"
+        },
+        {
+          "word": "5A",
+          "guess": "GREEN"
+        },
+        {
+          "word": "4D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6A",
+          "guess": "RISK"
+        },
+        {
+          "word": "2A",
+          "guess": "SPORT"
+        },
+        {
+          "word": "5D",
+          "guess": "GRAMMY"
+        },
+        {
+          "word": "7A",
+          "guess": "CITY"
+        },
+        {
+          "word": "3D",
+          "guess": "PREMIER"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GRANT"
+        },
+        {
+          "word": "5A",
+          "guess": "GREEN"
+        },
+        {
+          "word": "4D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6A",
+          "guess": "RISK"
+        },
+        {
+          "word": "2A",
+          "guess": "SPORT"
+        },
+        {
+          "word": "7A",
+          "guess": "CITY"
+        },
+        {
+          "word": "3D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 7,
+      "gave_up": false
+    }
+  ]
+}

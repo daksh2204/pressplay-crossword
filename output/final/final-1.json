@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#P#######",
+    "#L#A#####",
+    "#A#NIGEL#",
+    "#Y#T###U#",
+    "TECH#BBC#",
+    "#R#O###A#",
+    "#S#N#RISK",
+    "###Y#O###",
+    "#####B###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PLAYERS",
+      "clue": "Dowman was one of Arsenal’s best ___ during an underwhelming team display against Palace",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+        "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "ANTHONY",
+      "clue": "Can ___ Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+      "topic": "sports",
+      "source": {
+        "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "NIGEL",
+      "clue": "Rightwing leaders Kemi Badenoch and ___ Farage have also been notably quiet on Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "LUCAS",
+      "clue": "___ Bergvall then forced Verbruggen into a full-length diving save",
+      "topic": "sports",
+      "source": {
+        "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+        "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "TECH",
+      "clue": "Duelling monsters, ___ bros and gory possessions: 30 films to look forward to in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "BBC",
+      "clue": "Onwards and Sideways aired on ___ One and is on iPlayer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "RISK",
+      "clue": "Poundstretcher puts administrators on notice, with 3,000 jobs at ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "ROB",
+      "clue": "Beau Greaves unable to conjure another world darts miracle in defeat by ___ Cross",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves unable to conjure another world darts miracle in defeat by Rob Cross",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/beau-greaves-rob-cross-luke-littler-cor-dekker-world-darts-championship",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PLAYERS"
+        },
+        {
+          "word": "5A",
+          "guess": "TECH"
+        },
+        {
+          "word": "2D",
+          "guess": "ANTHONY"
+        },
+        {
+          "word": "7D",
+          "guess": "ROB"
+        },
+        {
+          "word": "7A",
+          "guess": "RISK"
+        },
+        {
+          "word": "4D",
+          "guess": "LUCAS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "TECH"
+        },
+        {
+          "word": "6A",
+          "guess": "BBC"
+        },
+        {
+          "word": "2D",
+          "guess": "ANTHONY"
+        },
+        {
+          "word": "7D",
+          "guess": "ROB"
+        },
+        {
+          "word": "7A",
+          "guess": "RISK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "NIGEL"
+        },
+        {
+          "word": "5A",
+          "guess": "TECH"
+        },
+        {
+          "word": "2D",
+          "guess": "ANTHONY"
+        },
+        {
+          "word": "7D",
+          "guess": "ROB"
+        },
+        {
+          "word": "7A",
+          "guess": "RISK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

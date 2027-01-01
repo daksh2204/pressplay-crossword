@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "in_band": 5,
+    "mean_distance_to_band": 0.667
+  },
+  "trained": {
+    "in_band": 9,
+    "mean_distance_to_band": 0
+  }
+}

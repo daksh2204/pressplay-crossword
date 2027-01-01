@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#####B###",
+    "###B#R###",
+    "##BREAK#M",
+    "###O#N##U",
+    "##LORD##R",
+    "#F#K#STEP",
+    "#TEST###H",
+    "#S######Y",
+    "#E#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "BRANDS",
+      "clue": "Imperial ___ can afford to tell bidders to cough up a proper price or go away",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "BROOKS",
+      "clue": "Villa were certainly unhappy with many of John ___’s decisions",
+      "topic": "sports",
+      "source": {
+        "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BREAK",
+      "clue": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three ___ records at the box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+        "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "MURPHY",
+      "clue": "Two matches later, Todd ___ is the only one still standing",
+      "topic": "sports",
+      "source": {
+        "title": "Australia are in disarray with trans-Tasman sibling power inverted. Time to send an SOS",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-must-recall-nathan-lyon-as-injury-decimates-bowling-attack",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "LORD",
+      "clue": "Anyway, ___ and Sproxton hired Park in 1985",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cracking Job Gromit: Aardman at 50 review – this magical journey into stop-motion will make you weep",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/cracking-job-gromit-aardman-at-50-review-bbc-documentary",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "FTSE",
+      "clue": "Imperial is one of the founder members of the ___ 100, which was launched in January 1984",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tobacco firm Imperial Brands rejects fresh £29bn bid from US and Japanese rivals",
+        "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "STEP",
+      "clue": "Cambridge University asks chancellor Chris Smith to ‘___ back from all official duties’",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+        "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "TEST",
+      "clue": "Root closes on run record plus a series-defining face-off: ___ match takeaways",
+      "topic": "sports",
+      "source": {
+        "title": "Root closes on run record plus a series-defining face-off: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-joe-root-record-sachin-tendulkar-first-test",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BREAK"
+        },
+        {
+          "word": "4D",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "STEP"
+        },
+        {
+          "word": "2D",
+          "guess": "BROOKS"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "BRANDS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BREAK"
+        },
+        {
+          "word": "7A",
+          "guess": "STEP"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "BRANDS"
+        },
+        {
+          "word": "5A",
+          "guess": "LORD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BREAK"
+        },
+        {
+          "word": "6D",
+          "guess": "FTSE"
+        },
+        {
+          "word": "7A",
+          "guess": "STEP"
+        },
+        {
+          "word": "8A",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "BRANDS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

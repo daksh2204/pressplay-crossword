@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-18",
+  "grid": [
+    "######E##",
+    "I###JIMMY",
+    "S#B#O#P##",
+    "LORDS#IAN",
+    "A#I#E#R##",
+    "N#T###E##",
+    "D#I######",
+    "##STAFF##",
+    "##H######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "EMPIRE",
+      "clue": "On Christmas Day, at least five new or expanding releases will start at the ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+        "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ISLAND",
+      "clue": "The former Love ___ winners Cach Mercer and Dani Dyer were fan favourites",
+      "topic": "entertainment",
+      "source": {
+        "title": "Strictly’s ‘throuple’ may have found their groove as series reaches climax",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/strictly-come-dancing-series-climax-new-presenters-ratings",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "JIMMY",
+      "clue": "___ Kimmel on Congress overriding Trump’s Epstein files veto: ‘Maga fever has finally broken’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jimmy Kimmel on Congress overriding Trump’s Epstein files veto: ‘Maga fever has finally broken’",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/jimmy-kimmel-epstein-veto-trump",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "JOSE",
+      "clue": "Michael van Gerwen, three times the champion, made hard work of the Portuguese minnow ___ Marques",
+      "topic": "sports",
+      "source": {
+        "title": "Fallon Sherrock falls at first hurdle at PDC world darts with defeat by Keane Barry",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/peter-wright-rising-star-henry-coates-michael-van-gerwen-fallon-sherrock",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BRITISH",
+      "clue": "The goods are then collected and shipped to UK homes, bypassing the embattled ___ high street",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I went undercover at a Chinese-owned warehouse in the UK. This is what I saw",
+        "url": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LORDS",
+      "clue": "Andy Burnham stands his ground over plan to abolish ___ despite Charles’s intervention",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+        "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 7,
+      "answer": "IAN",
+      "clue": "___ Robertson, sporting judgment and grappling rugby litigation",
+      "topic": "sports",
+      "source": {
+        "title": "Ian Robertson, sporting judgment and grappling rugby litigation",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/ian-robertson-sporting-judgment-and-grappling-rugby-litigation",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "STAFF",
+      "clue": "Anthropic paid UK ___ £1.2m on average last year",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic paid UK staff £1.2m on average last year",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LORDS"
+        },
+        {
+          "word": "7A",
+          "guess": "STAFF"
+        },
+        {
+          "word": "3D",
+          "guess": "JOSE"
+        },
+        {
+          "word": "3A",
+          "guess": "JIMMY"
+        },
+        {
+          "word": "6A",
+          "guess": "IAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LORDS"
+        },
+        {
+          "word": "2D",
+          "guess": "ISLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "STAFF"
+        },
+        {
+          "word": "1D",
+          "guess": "EMPIRE"
+        },
+        {
+          "word": "3A",
+          "guess": "JIMMY"
+        },
+        {
+          "word": "6A",
+          "guess": "IAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LORDS"
+        },
+        {
+          "word": "7A",
+          "guess": "STAFF"
+        },
+        {
+          "word": "4D",
+          "guess": "BRITISH"
+        },
+        {
+          "word": "3A",
+          "guess": "JIMMY"
+        },
+        {
+          "word": "6A",
+          "guess": "IAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

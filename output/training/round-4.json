@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#####H#S#",
+    "#J###A#C#",
+    "#ANTONIO#",
+    "#M###D#T#",
+    "SETS#S#L#",
+    "#S#E###A#",
+    "##ENGLAND",
+    "###S###D#",
+    "ARREST###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HANDS",
+      "clue": "In conversation as on the field, Turner uses his ___",
+      "topic": "sports",
+      "source": {
+        "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+        "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "SCOTLAND",
+      "clue": "Water suppliers in ___ and Northern Ireland are already owned by the government",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Failing water companies to become public-owned or not for profit, says Burnham",
+        "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "JAMES",
+      "clue": "Robert Pattinson will be a ‘rock star ___ Bond’, says director Denis Villeneuve",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ANTONIO",
+      "clue": "RB Leipzig ready to block January move by Arsenal for ___ Nusa",
+      "topic": "sports",
+      "source": {
+        "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+        "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SETS",
+      "clue": "Burnham proposal to abolish Lords in 10-year plan ___ scene for showdown with palace",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "SENSE",
+      "clue": "At 23, Rodrigo has a keen ___ of self-awareness",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
+        "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "ENGLAND",
+      "clue": "Asa Tribe ‘enjoying every minute’ of remarkable ___ debut in South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ARREST",
+      "clue": "ICC seeks ___ of two Venezuelan officials for crimes against humanity",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+        "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5A",
+          "guess": "SETS"
+        },
+        {
+          "word": "7A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "8A",
+          "guess": "ARREST"
+        },
+        {
+          "word": "4A",
+          "guess": "ANTONIO"
+        },
+        {
+          "word": "1D",
+          "guess": "HANDS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5A",
+          "guess": "SETS"
+        },
+        {
+          "word": "7A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "6D",
+          "guess": "SENSE"
+        },
+        {
+          "word": "8A",
+          "guess": "ARREST"
+        },
+        {
+          "word": "4A",
+          "guess": "ANTONIO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5A",
+          "guess": "SETS"
+        },
+        {
+          "word": "7A",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "2D",
+          "guess": "SCOTLAND"
+        },
+        {
+          "word": "8A",
+          "guess": "ARREST"
+        },
+        {
+          "word": "4A",
+          "guess": "ANTONIO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

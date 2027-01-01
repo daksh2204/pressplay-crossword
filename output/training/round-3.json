@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-16",
+  "grid": [
+    "ANDY#CUP#",
+    "#E###A#E#",
+    "#PUTIN#A#",
+    "#H###D#K#",
+    "#E###I###",
+    "#W##ADAM#",
+    "#####A###",
+    "##DESTROY",
+    "#####E###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ANDY",
+      "clue": "What to expect in ___ Burnham’s 10-year plan",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What to expect in Andy Burnham’s 10-year plan",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "NEPHEW",
+      "clue": "The Magician’s ___ isn’t released until February",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "CUP",
+      "clue": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao ___ semi-final",
+      "topic": "sports",
+      "source": {
+        "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+        "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CANDIDATE",
+      "clue": "The UK foreign secretary, Ed Miliband, has said the right ___ had to reflect UN values",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN likely to appoint first caretaker secretary general in 65 years as security council remains deadlocked",
+        "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "PEAK",
+      "clue": "___ South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+      "topic": "sports",
+      "source": {
+        "title": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "PUTIN",
+      "clue": "Vladimir ___ was invited but did not attend in person, instead appearing via video conference",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "ADAM",
+      "clue": "In the early action on Wednesday, ___ Gawlas sent Josh Rock crashing out",
+      "topic": "sports",
+      "source": {
+        "title": "Humphries takes first step on PDC World Darts collision course with Littler",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "DESTROY",
+      "clue": "Meta planned to scan and ___ books to train AI systems, documents show",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ANDY"
+        },
+        {
+          "word": "6A",
+          "guess": "ADAM"
+        },
+        {
+          "word": "7A",
+          "guess": "DESTROY"
+        },
+        {
+          "word": "3A",
+          "guess": "CUP"
+        },
+        {
+          "word": "4D",
+          "guess": "PEAK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ANDY"
+        },
+        {
+          "word": "7A",
+          "guess": "DESTROY"
+        },
+        {
+          "word": "2D",
+          "guess": "NEPHEW"
+        },
+        {
+          "word": "3A",
+          "guess": "CUP"
+        },
+        {
+          "word": "5A",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "4D",
+          "guess": "PEAK"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ANDY"
+        },
+        {
+          "word": "3D",
+          "guess": "CANDIDATE"
+        },
+        {
+          "word": "7A",
+          "guess": "DESTROY"
+        },
+        {
+          "word": "3A",
+          "guess": "CUP"
+        },
+        {
+          "word": "4D",
+          "guess": "PEAK"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 5,
+      "gave_up": false
+    }
+  ]
+}

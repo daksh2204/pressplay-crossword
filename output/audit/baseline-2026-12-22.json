@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#####P###",
+    "MAIL#R###",
+    "###OPEN##",
+    "#L#N#M#G#",
+    "#A#D#IRAQ",
+    "#B#O#E#R#",
+    "#OWNER#Y#",
+    "#U#######",
+    "#R#######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "PREMIER",
+      "clue": "What happens to a club’s academy after an unexpected promotion to the ___ League?",
+      "topic": "sports",
+      "source": {
+        "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MAIL",
+      "clue": "MPs call in Royal ___ bosses to address ‘national scandal’ of very late deliveries",
+      "topic": "current_affairs",
+      "source": {
+        "title": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+        "url": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "LONDON",
+      "clue": "Signal and the Chinese embassy in ___ were approached for comment",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chinese spies thought to have targeted US news site reporting on national security",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "OPEN",
+      "clue": "Jumanji: ___ World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "LABOUR",
+      "clue": "The Reform victories in once solid ___ heartlands have been remarkable",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Cultural vandalism’: anger at Reform plan to shut town’s museum and gallery",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "GARY",
+      "clue": "Flying Scotsman ___ Anderson steamrolls Michael Smith in battle of former champions",
+      "topic": "sports",
+      "source": {
+        "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "IRAQ",
+      "clue": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+        "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "OWNER",
+      "clue": "Waterstones ___ said to be weighing up £1.5bn bid for Vue cinema chain",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+        "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MAIL"
+        },
+        {
+          "word": "6D",
+          "guess": "GARY"
+        },
+        {
+          "word": "4A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "1D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "8A",
+          "guess": "OWNER"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MAIL"
+        },
+        {
+          "word": "6D",
+          "guess": "GARY"
+        },
+        {
+          "word": "1D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "4A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "8A",
+          "guess": "OWNER"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MAIL"
+        },
+        {
+          "word": "3D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "5D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "6D",
+          "guess": "GARY"
+        },
+        {
+          "word": "8A",
+          "guess": "OWNER"
+        },
+        {
+          "word": "1D",
+          "guess": "PREMIER"
+        },
+        {
+          "word": "4A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAQ"
+        }
+      ],
+      "words_solved": 8,
+      "gave_up": false
+    }
+  ]
+}

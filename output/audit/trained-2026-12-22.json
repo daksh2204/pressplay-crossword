@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "####Y###L",
+    "####O#JOE",
+    "####R#O#A",
+    "BLACK#H#G",
+    "###H##N#U",
+    "##JAMES#E",
+    "###I##O##",
+    "#LONDON##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "YORK",
+      "clue": "New ___ governor pardons 50 Cent for decades-old drug convictions",
+      "topic": "entertainment",
+      "source": {
+        "title": "New York governor pardons 50 Cent for decades-old drug convictions",
+        "url": "https://www.theguardian.com/music/2026/dec/22/50-cent-pardon-kathy-hochul",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LEAGUE",
+      "clue": "What happens to a club’s academy after an unexpected promotion to the Premier ___?",
+      "topic": "sports",
+      "source": {
+        "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 7,
+      "answer": "JOE",
+      "clue": "The Avengers director ___ Russo referenced Henriksen’s Aliens role in a post remembering the actor",
+      "topic": "entertainment",
+      "source": {
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "JOHNSON",
+      "clue": "Jumanji: Open World review – final time around the block for Dwayne ___’s rumble in the jungle",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BLACK",
+      "clue": "The 10 best ___ Christmas movies of all time",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best Black Christmas movies of all time",
+        "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "CHAIN",
+      "clue": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+        "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "JAMES",
+      "clue": "After the 76ers lost in Charlotte on Monday night, ___ did not address reporters",
+      "topic": "sports",
+      "source": {
+        "title": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "LONDON",
+      "clue": "Signal and the Chinese embassy in ___ were approached for comment",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chinese spies thought to have targeted US news site reporting on national security",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JOHNSON"
+        },
+        {
+          "word": "6A",
+          "guess": "JAMES"
+        },
+        {
+          "word": "4A",
+          "guess": "BLACK"
+        },
+        {
+          "word": "1D",
+          "guess": "YORK"
+        },
+        {
+          "word": "5D",
+          "guess": "CHAIN"
+        },
+        {
+          "word": "2D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JOHNSON"
+        },
+        {
+          "word": "3A",
+          "guess": "JOE"
+        },
+        {
+          "word": "4A",
+          "guess": "BLACK"
+        },
+        {
+          "word": "1D",
+          "guess": "YORK"
+        },
+        {
+          "word": "2D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "5D",
+          "guess": "CHAIN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "JOHNSON"
+        },
+        {
+          "word": "7A",
+          "guess": "LONDON"
+        },
+        {
+          "word": "4A",
+          "guess": "BLACK"
+        },
+        {
+          "word": "1D",
+          "guess": "YORK"
+        },
+        {
+          "word": "5D",
+          "guess": "CHAIN"
+        },
+        {
+          "word": "2D",
+          "guess": "LEAGUE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}

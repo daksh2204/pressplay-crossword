@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "###R#####",
+    "##BOSS###",
+    "###S#####",
+    "#COSMIC##",
+    "##F##D###",
+    "##F#NORTH",
+    "##I##L#E#",
+    "JACK###S#",
+    "##E####T#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ROSS",
+      "clue": "Gary Anderson’s vintage display sets up blockbuster clash with ___ Smith",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "BOSS",
+      "clue": "Gucci battles PR disaster after ___ says top customers ‘milked like cows’",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+        "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "COSMIC",
+      "clue": "___ rockin’ around the Christmas tree",
+      "topic": "entertainment",
+      "source": {
+        "title": "Cosmic rockin’ around the Christmas tree",
+        "url": "https://www.theguardian.com/music/2026/dec/30/cosmic-rockin-around-the-christmas-tree",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "OFFICE",
+      "clue": "UK cinema is set to top £1bn at the box ___ – but has it really bounced back?",
+      "topic": "entertainment",
+      "source": {
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "IDOL",
+      "clue": "Later she moved to Paris, eventually hosting the French version of Pop ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "NORTH",
+      "clue": "Zelenskyy also said Russia had used ___ Korea-made ballistic missiles during its attacks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "TEST",
+      "clue": "Cox-Smith job swap went wrong and Bedingham seized his chance: ___ match takeaways",
+      "topic": "sports",
+      "source": {
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "JACK",
+      "clue": "Durán volleyed home the rebound after hitting his penalty straight at the goalkeeper, ___ Walton",
+      "topic": "sports",
+      "source": {
+        "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
+        "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "4D",
+          "guess": "OFFICE"
+        },
+        {
+          "word": "7D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "ROSS"
+        },
+        {
+          "word": "8A",
+          "guess": "JACK"
+        },
+        {
+          "word": "3A",
+          "guess": "COSMIC"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "4D",
+          "guess": "OFFICE"
+        },
+        {
+          "word": "7D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "ROSS"
+        },
+        {
+          "word": "3A",
+          "guess": "COSMIC"
+        },
+        {
+          "word": "5D",
+          "guess": "IDOL"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "4D",
+          "guess": "OFFICE"
+        },
+        {
+          "word": "6A",
+          "guess": "NORTH"
+        },
+        {
+          "word": "7D",
+          "guess": "TEST"
+        },
+        {
+          "word": "1D",
+          "guess": "ROSS"
+        },
+        {
+          "word": "3A",
+          "guess": "COSMIC"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "words_solved": 6,
+      "gave_up": false
+    }
+  ]
+}
